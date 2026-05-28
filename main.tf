@@ -10,12 +10,12 @@ terraform{
 provider "docker" {}
 
 resource "docker_image" "nginx" {
-  name = "spacelift-nginx:latest"
+  name = "nginx:latest"
 }
 
 resource "docker_container""nginx_container"{
     image = docker_image.nginx.image_id
-    name = "spacelift-nginx"
+    name = "spacelift-nginx-v2"
 
     ports{
         internal = 80
